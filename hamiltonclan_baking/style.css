@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Ribeye&family=Ribeye+Marrow&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+/*
+font-family: "Ribeye", serif;
+ font-family: "Ribeye Marrow", serif;
+ font-family: "Roboto", sans-serif;
+*/
+
+header {
+    padding: 10px 0;
+    background-image: url('images/hero.png');
+    height:320px;
+    background-size:cover;
+    background-position:center top;
+    position:relative;
+}
+.chef {
+    text-align: center;
+}
+    .chef img {
+        width: 310px;
+        height: auto;
+        float: left;
+        border: 5px solid#769519be;
+        margin: 0 20px 15px 0;
+ }
+.start {
+text-align: center;
+
+ }
+.journey {
+text-align: center;
+}
+.chef p {
+line-height: 1.5;
+text-align: left;
+margin:0 15px 15px 15px;
+}
+.Journey p { 
+ line-height: 1.5;
+text-align: left;  
+margin:0 15px 15px 15px;
+}
+nav {
+    text-align: center;
+    background-color: #769519be;
+    border-top:15px solid #769519be;
+    padding:5px;
+    font-size:25px;
+   word-spacing: 20px;
+    
+}
+section {
+    background: #fff;
+    padding: 10px;
+    border: 2px solid #fff;
+}
+.merchandise {
+text-align: center;
+
+}
+.welcome {
+    text-align: center;
+    font-size: 18px;
+}
+.videos {
+flex-flow: row wrap;
+display: flex;
+}
+.videos .video {
+    box-sizing: border-box;
+    text-align: center;
+    padding: 35px;
+    flex:1 1 25%
+
+}
+.videos .video img {
+    height:190px;
+    width: 65%;
+    object-fit: cover;
+}
+main {
+    font-family: "Roboto", sans-serif;  
+}
+main section {
+   border-bottom: 10px solid #fff;
+}
+
+footer {
+    font-family: "Roboto", sans-serif;
+    background: #769519be;
+    border-top: 5px solid #c4c4c4;
+    padding: 15px;
+    position: relative;
+}
+
+/* desktop header */
+header {
+    height: 320px;
+    background-size: cover;
+}
+/* Tablet layout */
+@media screen and (max-width: 850px) {
+    header {
+background-position: center top;
+     height: 170px;
+background-size: contain;
+    }
+
+footer {
+   font-size: 15px;
+    }
+.videos .video {
+   min-width: 0;   
+    flex: 1 1 200px;
+  
+}
+.videos {
+    justify-content: center;
+    gap: 15px;
+ display: flex;
+    flex-wrap: wrap;
+}
+.videos .video img {
+    width: 100%;
+    height: auto;
+}
+}
+/*phone layout*/
+@media screen and (max-width: 600px) {
+    header {
+        background-size: contain;
+        background-position: center top;
+        background-repeat: no-repeat;
+        height: 130px;
+    }
+
+.videos .video img {
+width:60% ;
+object-fit:contain ;
+height: auto;
+}
+.videos .video {
+flex: 1 1 90%;
+padding: 20px;
+}
+}

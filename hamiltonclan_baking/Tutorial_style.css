@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Ribeye&family=Ribeye+Marrow&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+/*
+font-family: "Ribeye", serif;
+ font-family: "Ribeye Marrow", serif;
+ font-family: "Roboto", sans-serif;
+*/
+header {
+    padding: 10px 0;
+    background-image: url('images/hero.png');
+    height:320px;
+    background-size:cover;
+    background-position:center top;
+    position:relative;
+}
+.regularVideos img {
+height: 300px;
+object-fit: contain;
+width: 80%;
+}
+
+.PopularVideo {
+flex-flow: row wrap;
+display: flex;
+align-items: flex-start;
+margin-top: 110px;
+
+}
+.regularVideos {
+flex-wrap: wrap;
+display: flex;
+
+}
+nav {
+    text-align: center;
+    background-color: #769519be;
+    border-top:15px solid #769519be;
+    padding:5px;
+    font-size:25px;
+   word-spacing: 20px;
+    
+}
+
+.cake {
+    text-align: center;
+padding: 20px;
+flex: 1;
+
+}
+
+.cookies { 
+    text-align: center;
+padding: 20px;
+flex: 1;
+
+}
+.reelvideos {
+    flex-direction: column;
+display: flex;
+text-align: center;
+margin-bottom: 40px;
+}
+.reelimages img {
+ height: 130px;
+object-fit: cover;
+ width: 190px;
+
+}
+.reelimages { 
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+footer {
+    font-family: "Roboto", sans-serif;
+    background: #769519be;
+    border-top: 5px solid #c4c4c4;
+    padding: 15px;
+    position: relative;
+}
+.recipe {
+    margin-right: 0px;
+ padding: 5px;
+flex: 1;
+}
+.videoImage img {
+height: auto;
+width: 75%;
+margin-left: 55px;
+}
+.videoImage {
+    width: 35%;
+}
+@media screen and (max-width: 600px)
+ {
+      .reelimages {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .reelimages img {
+        width: 280px;
+        max-width: 100%;
+        height: auto;
+    }
+    .videoImage img {
+        width: 100%;
+        margin-left: 0;
+    }
+    .videoImage, .recipe {
+        width: 100%;
+    }
+
+    header {
+   background-size: contain;
+ background-position: center top;
+    background-repeat: no-repeat;
+    height: 120px;
+ }
+
+  .PopularVideo {
+    margin-top: 10px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .cake, .cookies {
+        padding: 5px;
+  
+    }
+
+  .regularVideos img {
+        height: auto;
+        width: 90%;
+    }
+}
+
+/* tablet layout */
+@media screen and (min-width: 601px) and (max-width: 850px)
+{
+    header {
+        background-size: cover;
+        height: 180px;
+    }
+    
+footer {
+   font-size: 15px;
+    }
+}
+

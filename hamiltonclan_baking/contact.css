@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Ribeye&family=Ribeye+Marrow&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+/*
+font-family: "Ribeye", serif;
+ font-family: "Ribeye Marrow", serif;
+ font-family: "Roboto", sans-serif;
+*/
+header {
+    padding: 10px 0;
+    background-image: url('images/hero.png');
+    height:320px;
+    background-size:cover;
+    background-position:center top;
+    position:relative;
+}
+
+main h1{
+    margin-bottom: 15px;
+    padding:15px ;
+}
+main h2 {
+   margin-bottom: 15px;
+ padding:15px ;
+}
+
+p {
+margin-left: 10px;
+
+}
+
+footer {
+    font-family: "Roboto", sans-serif;
+    background: #769519be;
+    border-top: 5px solid #c4c4c4;
+    padding: 15px;
+    position: relative;
+}
+nav {
+    text-align: center;
+    background-color: #769519be;
+    border-top:15px solid #769519be;
+    padding:5px;
+    font-size:25px;
+   word-spacing: 20px;
+    
+}
+main {
+padding: 30px;
+}
+
+main a {
+margin-bottom: 10px;
+font-weight: bold;
+color: #769519be;
+
+
+}
+
+section {
+margin-bottom: 10px ;
+padding: 10px;
+width: 70%;
+
+
+}
+main section {
+
+border:3px solid #769519be;
+padding: 18px;
+border-radius: 5px;
+
+/* desktop header */
+header {
+    height: 320px;
+    background-size: cover;
+}
+}
+/* Tablet layout */
+@media screen and (max-width: 850px) {
+    header {
+background-position: center top;
+     height: 170px;
+background-size: contain;
+
+    }
+    
+footer {
+   font-size: 15px;
+    }
+}
+/*phone layout*/
+
+@media screen and (max-width: 600px) {
+    header {
+        background-size: contain;
+        background-position: center top;
+        background-repeat: no-repeat;
+        height: 130px;
+    }
+main section {
+    margin-left: auto;
+    margin-right: auto;
+}
+main h1 {
+    text-align: center;
+    padding: 0;
+    margin-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
